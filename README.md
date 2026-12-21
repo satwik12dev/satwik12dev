@@ -63,6 +63,7 @@ satwik@distributed-node:~$ neofetch --profile
 * **Primary Engine:** Java (Spring Boot) &bull; TypeScript / Node.js &bull; SQL &bull; Python
 * **Data & Cache:** PostgreSQL &bull; MySQL &bull; Redis In-Memory Cache &bull; MongoDB
 * **Deployment:** Docker Multi-stage Builds &bull; Linux &bull; CI/CD Pipelines
+* **Open Source:** Contributor to [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) (2 merged PRs)
 * **Mission:** Engineering high-resilience systems that scale gracefully under peak load 🚀
 * **Availability:** **Actively interviewing for Software Engineering & Backend roles**
 
@@ -220,24 +221,28 @@ satwik@distributed-node:~$ neofetch --profile
     </td>
   </tr>
 
-  <!-- Project 4: AI Resume Analyzer -->
+  <!-- Project 4: WorkFlowX -->
   <tr>
     <td width="100%" valign="top">
-      <h3>🤖 AI Resume Intelligence & ATS Evaluation Engine</h3>
+      <h3>📋 WorkFlowX &mdash; Multi-Tenant Project & Team Management Platform</h3>
       <p>
-        <a href="https://github.com/satwik12dev" target="_blank">
+        <a href="https://github.com/satwik12dev/Work-Flow" target="_blank">
           <img src="https://img.shields.io/badge/Repository-0f172a?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Gemini_1.5_Pro-4f46e5?style=for-the-badge&logo=google&logoColor=white"/>
         <img src="https://img.shields.io/badge/Node.js-22c55e?style=for-the-badge&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-38bdf8?style=for-the-badge&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Express_5-475569?style=for-the-badge&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-16a34a?style=for-the-badge&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis_%26_BullMQ-ef4444?style=for-the-badge&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=for-the-badge&logo=socket.io&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React_18-38bdf8?style=for-the-badge&logo=react&logoColor=black"/>
         <img src="https://img.shields.io/badge/Docker-0284c7?style=for-the-badge&logo=docker&logoColor=white"/>
       </p>
-      <p><i>Automated resume parsing engine and semantic ATS score evaluator powered by large language model inference.</i></p>
+      <p><i>Full-stack multi-tenant Project & Team Management System with strict organization isolation, rotating JWT sessions, Redis HMAC OTP verification, async BullMQ workers, and real-time Socket.IO notifications.</i></p>
       <ul>
-        <li>🧠 <b>LLM Inference Pipeline:</b> Structured prompt chaining with <b>Google Gemini 1.5 Pro</b> for deep semantic ATS benchmarking.</li>
-        <li>📄 <b>Asynchronous Processing:</b> Engineered background document extractor for PDF tokenization, syntax analysis, and missing keyword identification.</li>
+        <li>🏢 <b>Multi-Tenant Security & RBAC:</b> Enforced org-scoped access control (<code>ADMIN</code>, <code>MANAGER</code>, <code>EMPLOYEE</code>), rotating refresh tokens with reuse detection in HTTP-only cookies, and Redis-backed HMAC-SHA256 OTP verification.</li>
+        <li>⚡ <b>Async Outbox & Real-Time Layer:</b> Built a transactional <code>EmailOutbox</code> with BullMQ workers (Brevo emails & hourly deadline/overdue scanner), Cloudinary file uploads, and JWT-authenticated Socket.IO rooms.</li>
+        <li>🛡️ <b>Hardened & Production-Ready:</b> Added Helmet, CSRF origin checks, dedicated rate limiters, NoSQL/HPP sanitization, Swagger/OpenAPI docs, Jest + Supertest suites, and Docker Compose (MongoDB Replica Set <code>rs0</code>, Redis, API & worker).</li>
       </ul>
     </td>
   </tr>
@@ -249,6 +254,53 @@ satwik@distributed-node:~$ neofetch --profile
   <br/>
   <sub><i>"Ship code with precision, test edge cases with paranoia."</i></sub>
   <br/><br/>
+  <img src="assets/animated-divider.svg" width="100%" alt="divider" />
+</div>
+
+<br/>
+
+<!-- ═══════════════════════ OPEN SOURCE CONTRIBUTIONS ═══════════════════════ -->
+
+### 🌐 &nbsp;Open Source Contributions
+
+<p>
+  <img src="https://img.shields.io/badge/Merged_PRs-2-22c55e?style=for-the-badge&logo=github&logoColor=white"/>
+  &nbsp;
+  <a href="https://github.com/clipy-recorder/clipy" target="_blank">
+    <img src="https://img.shields.io/badge/Featured_Repo-clipy--recorder%2Fclipy-0284c7?style=for-the-badge&logo=rust&logoColor=white"/>
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/clipy-recorder/clipy?style=for-the-badge&logo=github&label=Repo%20Stars&color=f59e0b&labelColor=0f172a"/>
+</p>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Repository</th>
+      <th align="left">Pull Request</th>
+      <th align="center">Status</th>
+      <th align="center">Merged On</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/clipy-recorder/clipy" target="_blank"><b>clipy-recorder/clipy</b></a><br/><sub>AI-native screen recorder &bull; Rust</sub></td>
+      <td><a href="https://github.com/clipy-recorder/clipy/pull/792" target="_blank"><b>#792</b> &mdash; <code>fix(transcribe): reject malformed HTTP 200 replies in OpenAI-compatible provider</code></a><br/><sub>+23 / -7 lines across 2 files</sub></td>
+      <td align="center"><img src="https://img.shields.io/badge/MERGED-8957e5?style=flat-square&logo=git-merge&logoColor=white" alt="Merged"/></td>
+      <td align="center">Nov 30, 2026</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/clipy-recorder/clipy" target="_blank"><b>clipy-recorder/clipy</b></a><br/><sub>AI-native screen recorder &bull; Rust</sub></td>
+      <td><a href="https://github.com/clipy-recorder/clipy/pull/788" target="_blank"><b>#788</b> &mdash; <code>fix(desktop): allow Copy image when screenshot scene exceeds 512 KB</code></a><br/><sub>+7 / -3 lines across 1 file</sub></td>
+      <td align="center"><img src="https://img.shields.io/badge/MERGED-8957e5?style=flat-square&logo=git-merge&logoColor=white" alt="Merged"/></td>
+      <td align="center">Nov 30, 2026</td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<div align="center">
   <img src="assets/animated-divider.svg" width="100%" alt="divider" />
 </div>
 
